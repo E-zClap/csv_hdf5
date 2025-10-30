@@ -335,7 +335,7 @@ This script converts CSV files to HDF5 datasets with metadata preservation.
 
 **Get the script:**
 
-Download from the repository: [csv_to_h5.py](https://github.com/E-zClap/csv_hdf5/csv_to_h5.py)
+Download from the repository: [csv_to_h5.py](https://github.com/E-zClap/csv_hdf5/blob/main/csv_to_h5.py)
 
 Or clone the entire repository:
 
@@ -387,7 +387,7 @@ This script exports HDF5 datasets to CSV files, preserving metadata in sidecar J
 
 **Get the script:**
 
-Download from the repository: [h5_to_csv.py](https://github.com/E-zClap/csv_hdf5/h5_to_csv.py)
+Download from the repository: [h5_to_csv.py](https://github.com/E-zClap/csv_hdf5/blob/main/h5_to_csv.py)
 
 Or clone the entire repository:
 
